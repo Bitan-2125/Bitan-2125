@@ -1,76 +1,51 @@
 # 👋 Hi, I’m Bitan Das
 
-- 📧 **Email**: 23uec529@lnmiit.ac.in / bitandas975@gmail.com  
-- **LinkedIn**: [linkedin.com/in/bitan-das-b84551278](https://www.linkedin.com/in/bitan-das-b84551278/)  
-- **GitHub**: [github.com/Bitan-2125](https://github.com/Bitan-2125)
-- **Leetcode**: [leetcode.com/u/Bitan_09](https://leetcode.com/u/Bitan_09/).
+**Software Engineering · Full-Stack Development · Applied AI**
 
----
+I like building web apps from the database to the interface. Some of my favorite problems are the ones users rarely see, like keeping a chat consistent when a connection drops or catching a SQL bug that slips past the sample tests.
 
-### 🚀 About Me
+I’m a final-year Electronics and Communication Engineering student at **LNMIIT Jaipur**, graduating in **May 2027**. I’m available immediately for **full-time roles and paid internships** in software development and AI engineering.
 
-I am an AI specialist with a strong background in designing and deploying AI models across various domains. My foundation is in Data Structures & Algorithms using C++.
+[Portfolio](https://bitan-2125.github.io/personal-portfolio/) · [LinkedIn](https://www.linkedin.com/in/bitan-das-b84551278/) · [LeetCode](https://leetcode.com/u/Bitan_09/) · [Email](mailto:bitandas975@gmail.com) · [Campus email](mailto:23uec529@lnmiit.ac.in)
 
--  I am currently deepening my expertise in **LLMs, Generative AI, and Agentic AI systems** using Python.  
--  I am passionate about building **autonomous solutions** that connect advanced technology with real-world challenges.  
--  Pursuing a **B.Tech. in Electronics & Communication Engineering** from **The LNM Institute of Information Technology**, Jaipur.  
--  I have solved **300+ coding problems** on platforms like LeetCode, Codeforces, and CodeStudio.
+## 🚀 My Favorite Projects
 
----
+### [Auralis AI](https://github.com/Bitan-2125/Auralis_AI) · [Live demo](https://auralis-ai-gamma.vercel.app/)
 
-### 💻 My Tech Stack
+Upload a document, ask a question, and open the passages behind the answer. I used BM25 to rank passages within each chat and built the streaming API so an interrupted reply never becomes part of the next prompt.
 
-**Programming Languages**
-<p>
-    <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-    <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
-</p>
+`FastAPI` `React` `PostgreSQL` `Server-Sent Events` `BM25`
 
-**Frameworks**
-<p>
-    <img src="https://img.shields.io/badge/LangGraph-000000?style=for-the-badge" alt="LangGraph"/>
-    <img src="https://img.shields.io/badge/CrewAI-000000?style=for-the-badge" alt="CrewAI"/>
-    <img src="https://img.shields.io/badge/LangChain-000000?style=for-the-badge" alt="LangChain"/>
-    <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-    <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Scikit-Learn"/>
-    <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-    <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
-    <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="ReactJS"/>
-</p>
+### [Coding Assessment Validator](https://github.com/Bitan-2125/Coding-Assessment-Question-Bank-Validator)
 
-**AI/ML/DL**
-<p>
-    <span>AI Agents</span> | <span>Agentic AI</span> | <span>LLMs</span> | <span>RAG Systems</span> | <span>Deep Learning</span>
-</p>
+I built a web and command-line runner for **20 algorithm problems and 10 SQL questions**. It checks **182 reference cases** across Python, C++ and SQL. Separate SQL fixtures catch queries that pass the sample data but fail on duplicate rows, nulls or empty tables.
 
-**Databases/VectorDB**
-<p>
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-    <img src="https://img.shields.io/badge/ChromaDB-21443D?style=for-the-badge&logo=chroma&logoColor=white" alt="ChromaDB"/>
-    <img src="https://img.shields.io/badge/FAISS-0077B5?style=for-the-badge&logo=faiss&logoColor=white" alt="FAISS"/>
-</p>
+`Python` `C++17` `Flask` `SQLite` `Hypothesis` `GitHub Actions`
 
----
+### [SmartFin](https://github.com/Bitan-2125/Smartfin-Agent-Based-Financial-Advisor) · [Live demo](https://smartfin-advisor.vercel.app/)
 
-### 🚀 My Favorite Projects
+SmartFin estimates when you can pay off a loan and how much to save each month for an inflation-adjusted goal. I kept the calculations in Python so the planner works even when the optional AI explanations and market search are offline.
 
-#### 1. SmartFin — Agentic AI Financial Advisor
-- **Description**: Architected an autonomous financial advisor using LangGraph for deterministic state-machine reasoning and tool-calling. Integrated real-time market research tools to provide context-aware investment guidance and transparent financial planning workflows.  
-- **Tech Stack**: LangGraph, Groq, Streamlit, AI Agents, LLMs  
-- **Repository**: [SmartFin Financial Advisor](https://github.com/Bitan-2125/Smartfin-Agent-Based-Financial-Advisor)
+`Python` `Flask` `LangGraph` `PostgreSQL` `Groq` `Tavily`
 
----
+### [RadioML · Automatic Modulation Classification](https://github.com/Bitan-2125/Deep-Learning-Based-Modulation-Detection)
 
-#### 2. JudgeIQ — Court Judgment Intelligence Platform
-- **Description**: Developed an AI-powered legal intelligence platform that automates extraction of actionable insights from court judgment PDFs using LLM-driven workflows. Built multilingual document processing pipelines with OCR, LangChain agents, compliance tracking, and human-in-the-loop verification systems.  
-- **Tech Stack**: LangChain, Groq API, Flask, PostgreSQL, OCR, AI Agents  
-- **Repository**: [JudgeIQ](https://github.com/Bitan-2125/JudgeIQ-)
+I co-developed a CNN-LSTM model to identify **11 modulation types** from radio signals. We evaluated it on 44,000 samples across 20 noise levels. At a signal-to-noise ratio of **6 dB**, it reached **83.53% accuracy**.
 
----
+`TensorFlow` `Keras` `NumPy` `scikit-learn`
 
-#### 3. Harvestify — AI Precision Farming Platform
-- **Description**: Built a full-stack AI platform integrating Machine Learning, Deep Learning, and LLMs for crop recommendation, disease detection, and agricultural planning. Implemented Random Forest and ResNet9 models with real-time weather integration and multilingual AI advisory generation.  
-- **Tech Stack**: Flask, Random Forest, ResNet9, Groq LLM, Tavily, Deep Learning  
-- **Repository**: [Harvestify](https://github.com/Bitan-2125/Crop_monitoring_system)
+## 💼 Experience
 
+**Machine Learning Intern · Unified Mentor**  
+June–July 2026 · Remote
+
+For [Parcl’s buyer segmentation dashboard](https://github.com/Bitan-2125/Parcl-Buyer-Segmentation-Investment-Intelligence), I combined 2,000 client profiles with 7,305 property sales. I compared K-means and hierarchical clustering, then built a Streamlit dashboard to explore how investment and loan use varied across four buyer groups.
+
+## 💻 What I work with
+
+- **Languages** · Python, C++, JavaScript, SQL
+- **Backend and web** · FastAPI, Flask, React, SQLAlchemy, PostgreSQL
+- **AI and search** · LangGraph, LangChain, BM25, FAISS, PyTorch, TensorFlow
+- **Testing and deployment** · Hypothesis, GitHub Actions, Docker, Vercel
+
+I also practice data structures and algorithms in C++ and have solved **300+ problems** across LeetCode and Codeforces.
